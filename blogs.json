@@ -1,0 +1,10 @@
+[
+  {
+    "id": "sample-post-1",
+    "title": "Welcome to Modern Blog!",
+    "content": "# Welcome to Modern Blog!\n\nThis is a sample blog post to demonstrate the **Modern Blog** application. This app supports full **Markdown** syntax, making it easy to write rich, formatted content.\n\n## Features\n\n- ✅ **Markdown Support**: Write using familiar Markdown syntax\n- ✅ **Live Preview**: See your content before publishing\n- ✅ **Syntax Highlighting**: Code blocks with beautiful highlighting\n- ✅ **Responsive Design**: Looks great on all devices\n- ✅ **Modern UI**: Clean, professional appearance\n\n## Code Example\n\nHere's a simple Python function:\n\n```python\ndef greet(name):\n    \"\"\"A simple greeting function\"\"\"\n    return f\"Hello, {name}! Welcome to Modern Blog.\"\n\n# Usage\nmessage = greet(\"World\")\nprint(message)\n```\n\n## Markdown Syntax\n\nYou can use various Markdown elements:\n\n### Lists\n\n**Unordered list:**\n- Item 1\n- Item 2\n- Item 3\n\n**Ordered list:**\n1. First item\n2. Second item\n3. Third item\n\n### Quotes\n\n> \"The best way to predict the future is to create it.\" - Peter Drucker\n\n### Links and Images\n\nCheck out [Markdown Guide](https://www.markdownguide.org/) for more syntax examples.\n\n### Tables\n\n| Feature | Status |\n|---------|--------|\n| Markdown | ✅ |\n| Preview | ✅ |\n| Responsive | ✅ |\n\n## Getting Started\n\n1. Click **\"Write Post\"** to create your first blog post\n2. Use the **Preview** button to see how your Markdown will look\n3. **Publish** when you're ready!\n\nHappy blogging! 🎉",
+    "author": "Modern Blog Team",
+    "created_at": "2024-01-15T10:00:00",
+    "updated_at": "2024-01-15T10:00:00"
+  }
+]
