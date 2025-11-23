@@ -11,12 +11,19 @@ A modern, responsive blog application built with Flask and Tailwind CSS that sup
 - **CRUD Operations**: Create, read, update, and delete blog posts
 - **Responsive Design**: Works great on desktop and mobile devices
 
-
 The app features:
 - A clean home page showing all blog posts in a card layout
 - A markdown editor with live preview functionality
 - Individual blog post pages with proper typography
 - Edit functionality for existing posts
+
+## Technologies Used
+
+- **Backend**: Flask (Python web framework)
+- **Frontend**: HTML5, Tailwind CSS, JavaScript
+- **Markdown Processing**: Python-Markdown with syntax highlighting
+- **Storage**: JSON file (simple and portable)
+- **Icons**: Heroicons (via Tailwind CSS)
 
 ## Installation
 
@@ -64,14 +71,6 @@ blog_app/
     ├── edit_blog.html    # Edit post form
     └── blog_detail.html  # Individual post view
 ```
-
-## Technologies Used
-
-- **Backend**: Flask (Python web framework)
-- **Frontend**: HTML5, Tailwind CSS, JavaScript
-- **Markdown Processing**: Python-Markdown with syntax highlighting
-- **Storage**: JSON file (simple and portable)
-- **Icons**: Heroicons (via Tailwind CSS)
 
 ### Styling
 The app uses Tailwind CSS for styling. You can customize the appearance by modifying the CSS classes in the templates.
