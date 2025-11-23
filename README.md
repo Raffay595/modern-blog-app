@@ -2,7 +2,7 @@
 
 A modern, responsive blog application built with Flask and Tailwind CSS that supports Markdown for writing posts.
 
-**Features**
+## Features
 
 - **Markdown Support**: Write blog posts using Markdown syntax
 - **Modern UI**: Clean, responsive design with Tailwind CSS
