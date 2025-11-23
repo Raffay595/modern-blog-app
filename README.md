@@ -65,7 +65,7 @@ blog_app/
     └── blog_detail.html  # Individual post view
 ```
 
-**Technologies Used**
+## Technologies Used
 
 - **Backend**: Flask (Python web framework)
 - **Frontend**: HTML5, Tailwind CSS, JavaScript
@@ -73,11 +73,11 @@ blog_app/
 - **Storage**: JSON file (simple and portable)
 - **Icons**: Heroicons (via Tailwind CSS)
 
-**Styling:**
+### Styling
 The app uses Tailwind CSS for styling. You can customize the appearance by modifying the CSS classes in the templates.
 
-**Storage:**
+### Storage
 Currently uses JSON file storage. You can easily extend this to use a database by modifying the `load_blogs()` and `save_blogs()` functions in `app.py`.
 
-**Contributing:**
+### Contributing
 Feel free to submit issues and enhancement requests!
