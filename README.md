@@ -43,7 +43,7 @@ The app features:
 
 5. **Open your browser** and go to `http://localhost:5000`
 
-**Usage**
+**Usage:**
 
 1. Click "Write Post" in the navigation
 2. Fill in the title and author (optional)
@@ -73,11 +73,11 @@ blog_app/
 - **Storage**: JSON file (simple and portable)
 - **Icons**: Heroicons (via Tailwind CSS)
 
-**Styling**
+**Styling:**
 The app uses Tailwind CSS for styling. You can customize the appearance by modifying the CSS classes in the templates.
 
-**Storage**
+**Storage:**
 Currently uses JSON file storage. You can easily extend this to use a database by modifying the `load_blogs()` and `save_blogs()` functions in `app.py`.
 
-**Contributing**
+**Contributing:**
 Feel free to submit issues and enhancement requests!
