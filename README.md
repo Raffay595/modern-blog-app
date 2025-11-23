@@ -1,4 +1,4 @@
-**Modern Blog App**
+# Modern Blog App
 
 A modern, responsive blog application built with Flask and Tailwind CSS that supports Markdown for writing posts.
 
