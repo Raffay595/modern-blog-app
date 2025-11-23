@@ -44,7 +44,6 @@ The app features:
 5. **Open your browser** and go to `http://localhost:5000`
 
 **Usage**
- Creating a Blog Post
 
 1. Click "Write Post" in the navigation
 2. Fill in the title and author (optional)
