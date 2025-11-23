@@ -18,7 +18,7 @@ The app features:
 - Individual blog post pages with proper typography
 - Edit functionality for existing posts
 
-**Installation**
+## Installation
 
 1. **Clone or navigate to the project directory**:
    ```bash
